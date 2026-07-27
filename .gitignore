@@ -1,6 +1,7 @@
 # Secrets — never commit a key
 .env
 .env.*
+!.env.example
 *.key
 
 # Recipe output
