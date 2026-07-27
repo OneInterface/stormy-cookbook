@@ -4,8 +4,8 @@ max_redirects = 5
 max_retries = 2
 timeout = 20
 
-# Some hosts rate-limit or block CI user agents; treat those as reachable.
-accept = [200, 206, 429]
+# Accepted status codes are passed on the command line in the workflow, because
+# some hosts rate-limit CI user agents and a 429 is not a broken link.
 
 exclude = [
   # Illustrative URLs inside sample responses — deliberately not real.
@@ -28,4 +28,5 @@ exclude = [
   "^https://.*\\.linkedin\\.com",
 ]
 
-exclude_mail = true
+# Don't try to deliver to founders@stormy.ai on every CI run.
+include_mail = false
