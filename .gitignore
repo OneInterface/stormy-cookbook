@@ -1,0 +1,28 @@
+# Secrets — never commit a key
+.env
+.env.*
+*.key
+
+# Recipe output
+*.csv
+*.db
+*.sqlite3
+outreach.csv
+competitors.csv
+snapshots.db
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node
+node_modules/
+package-lock.json
+pnpm-lock.yaml
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

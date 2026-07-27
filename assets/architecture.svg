@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-label="Architecture: your agent talks to Stormy over MCP or REST; Stormy handles auth, caching, durable jobs, rate limits and metering, then reads public data from six social networks">
+  <defs>
+    <linearGradient id="abg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A0F1C"/>
+      <stop offset="1" stop-color="#101A30"/>
+    </linearGradient>
+    <linearGradient id="aaccent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5B8DEF"/>
+      <stop offset="1" stop-color="#8B7CF6"/>
+    </linearGradient>
+    <marker id="arw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#5B8DEF"/>
+    </marker>
+    <marker id="arwg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#475C82"/>
+    </marker>
+  </defs>
+
+  <rect width="1280" height="640" fill="url(#abg)"/>
+  <rect x="0" y="0" width="1280" height="3" fill="url(#aaccent)"/>
+
+  <text x="60" y="62" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="-0.4" fill="#F2F6FF">How a request flows</text>
+  <text x="60" y="90" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" fill="#7C8BA8">Your agent never touches a scraper, a proxy pool, or six different vendor SDKs.</text>
+
+  <g font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="2.2" fill="#4E5F80">
+    <text x="60" y="140">1 · YOUR SIDE</text>
+    <text x="360" y="140">2 · TRANSPORT</text>
+    <text x="646" y="140">3 · STORMY</text>
+    <text x="1034" y="140">4 · PUBLIC DATA</text>
+  </g>
+
+  <g font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <rect x="60" y="160" width="230" height="300" rx="16" fill="#0F1829" stroke="#243350"/>
+    <text x="84" y="192" font-size="15" font-weight="600" fill="#D6E0F5">Agents &amp; apps</text>
+    <g font-size="14" fill="#93A2BE">
+      <rect x="84" y="210" width="182" height="34" rx="9" fill="#141F38" stroke="#26344F"/><text x="100" y="232">Claude Code</text>
+      <rect x="84" y="252" width="182" height="34" rx="9" fill="#141F38" stroke="#26344F"/><text x="100" y="274">Cursor</text>
+      <rect x="84" y="294" width="182" height="34" rx="9" fill="#141F38" stroke="#26344F"/><text x="100" y="316">Codex CLI</text>
+      <rect x="84" y="336" width="182" height="34" rx="9" fill="#141F38" stroke="#26344F"/><text x="100" y="358">ChatGPT connector</text>
+      <rect x="84" y="378" width="182" height="34" rx="9" fill="#141F38" stroke="#26344F"/><text x="100" y="400">Your backend</text>
+    </g>
+    <text x="84" y="436" font-size="12.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#5C6C8C">Bearer $STORMY_API_KEY</text>
+  </g>
+
+  <line x1="292" y1="250" x2="352" y2="250" stroke="#5B8DEF" stroke-width="2" marker-end="url(#arw)"/>
+  <line x1="292" y1="370" x2="352" y2="370" stroke="#475C82" stroke-width="2" marker-end="url(#arwg)"/>
+
+  <g font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <rect x="360" y="196" width="228" height="110" rx="14" fill="#12203A" stroke="#3557A0"/>
+    <text x="384" y="228" font-size="15" font-weight="600" fill="#9EC0FF">MCP server</text>
+    <text x="384" y="252" font-size="13" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#C9D6EE">https://stormy.ai/mcp</text>
+    <text x="384" y="274" font-size="12.5" fill="#7C8BA8">Streamable HTTP · 10 tools</text>
+    <text x="384" y="292" font-size="12.5" fill="#7C8BA8">search · profile · emails · jobs</text>
+
+    <rect x="360" y="322" width="228" height="110" rx="14" fill="#101A2E" stroke="#2A3B5C"/>
+    <text x="384" y="354" font-size="15" font-weight="600" fill="#B9C7E2">REST API</text>
+    <text x="384" y="378" font-size="13" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#C9D6EE">https://stormy.ai/api/v1</text>
+    <text x="384" y="400" font-size="12.5" fill="#7C8BA8">POST /search /profile /emails</text>
+    <text x="384" y="418" font-size="12.5" fill="#7C8BA8">POST + GET /jobs</text>
+  </g>
+
+  <line x1="590" y1="250" x2="638" y2="286" stroke="#5B8DEF" stroke-width="2" marker-end="url(#arw)"/>
+  <line x1="590" y1="378" x2="638" y2="336" stroke="#475C82" stroke-width="2" marker-end="url(#arwg)"/>
+
+  <g font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <rect x="646" y="160" width="330" height="300" rx="16" fill="#0F1829" stroke="#2F4571"/>
+    <text x="670" y="192" font-size="15" font-weight="600" fill="#D6E0F5">One shared service</text>
+    <g font-size="13.5">
+      <rect x="670" y="210" width="282" height="36" rx="9" fill="#141F38" stroke="#26344F"/>
+      <circle cx="690" cy="228" r="4" fill="#38BDF8"/><text x="706" y="233" fill="#A9B8D4">API key · plan · entitlements</text>
+      <rect x="670" y="254" width="282" height="36" rx="9" fill="#141F38" stroke="#26344F"/>
+      <circle cx="690" cy="272" r="4" fill="#5B8DEF"/><text x="706" y="277" fill="#A9B8D4">Cache-first router (fresh=false)</text>
+      <rect x="670" y="298" width="282" height="36" rx="9" fill="#141F38" stroke="#26344F"/>
+      <circle cx="690" cy="316" r="4" fill="#8B7CF6"/><text x="706" y="321" fill="#A9B8D4">Durable job queue + retries</text>
+      <rect x="670" y="342" width="282" height="36" rx="9" fill="#141F38" stroke="#26344F"/>
+      <circle cx="690" cy="360" r="4" fill="#F59E0B"/><text x="706" y="365" fill="#A9B8D4">Shared provider rate limits</text>
+      <rect x="670" y="386" width="282" height="36" rx="9" fill="#141F38" stroke="#26344F"/>
+      <circle cx="690" cy="404" r="4" fill="#34D399"/><text x="706" y="409" fill="#A9B8D4">Usage meter · per-call receipt</text>
+    </g>
+    <text x="670" y="443" font-size="12.5" fill="#5C6C8C">Contact fields stripped unless you call /emails</text>
+  </g>
+
+  <line x1="978" y1="306" x2="1026" y2="306" stroke="#5B8DEF" stroke-width="2" marker-end="url(#arw)"/>
+
+  <g font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14">
+    <rect x="1034" y="160" width="186" height="300" rx="16" fill="#0F1829" stroke="#243350"/>
+    <circle cx="1062" cy="200" r="5" fill="#E4405F"/><text x="1080" y="205" fill="#B9C7E2">Instagram</text>
+    <circle cx="1062" cy="244" r="5" fill="#FF3B30"/><text x="1080" y="249" fill="#B9C7E2">YouTube</text>
+    <circle cx="1062" cy="288" r="5" fill="#22D3EE"/><text x="1080" y="293" fill="#B9C7E2">TikTok</text>
+    <circle cx="1062" cy="332" r="5" fill="#E2E8F0"/><text x="1080" y="337" fill="#B9C7E2">X (Twitter)</text>
+    <circle cx="1062" cy="376" r="5" fill="#3B82F6"/><text x="1080" y="381" fill="#B9C7E2">LinkedIn</text>
+    <circle cx="1062" cy="420" r="5" fill="#FF6A33"/><text x="1080" y="425" fill="#B9C7E2">Reddit</text>
+  </g>
+
+  <g font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <rect x="60" y="500" width="1160" height="96" rx="14" fill="#0D1626" stroke="#213050"/>
+    <text x="84" y="530" font-size="13" font-weight="600" letter-spacing="2" fill="#4E5F80">EVERY SUCCESSFUL RESPONSE COMES BACK WITH</text>
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" fill="#A9B8D4">
+      <text x="84" y="562">results[] or data</text>
+      <text x="290" y="562" fill="#3E4F70">│</text>
+      <text x="320" y="562">usage.operation</text>
+      <text x="500" y="562" fill="#3E4F70">│</text>
+      <text x="530" y="562">usage.billed_results</text>
+      <text x="760" y="562" fill="#3E4F70">│</text>
+      <text x="790" y="562">usage.cost_usd</text>
+      <text x="950" y="562" fill="#3E4F70">│</text>
+      <text x="980" y="562">usage.remaining_usage_usd</text>
+    </g>
+    <text x="84" y="584" font-size="12.5" fill="#5C6C8C">You are billed for outcomes, not requests. A verified email that is not found costs $0.00.</text>
+  </g>
+</svg>

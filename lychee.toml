@@ -1,0 +1,31 @@
+# Configuration for lycheeverse/lychee — see .github/workflows/link-check.yml
+
+max_redirects = 5
+max_retries = 2
+timeout = 20
+
+# Some hosts rate-limit or block CI user agents; treat those as reachable.
+accept = [200, 206, 429]
+
+exclude = [
+  # Illustrative URLs inside sample responses — deliberately not real.
+  "^https://checkout\\.stripe\\.com/",
+  "^https://reddit\\.com/r/espresso/comments/",
+  "^https://tiktok\\.com/@",
+  "^https://www\\.tiktok\\.com/@",
+  "^https://instagram\\.com/",
+  "^https://www\\.instagram\\.com/",
+  "^https://youtube\\.com/@",
+  "^https://www\\.youtube\\.com/@",
+  "^https://youtu\\.be/",
+  "^https://linkedin\\.com/",
+  "^https://www\\.linkedin\\.com/",
+  "^https://x\\.com/",
+  "^https://twitter\\.com/",
+  "^https://buildwithalex\\.com",
+  # Social networks block datacentre IPs outright.
+  "^https://.*\\.instagram\\.com",
+  "^https://.*\\.linkedin\\.com",
+]
+
+exclude_mail = true

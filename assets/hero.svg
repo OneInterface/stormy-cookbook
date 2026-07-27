@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="520" viewBox="0 0 1280 520" role="img" aria-label="Stormy AI — Social Data Cookbook. One API for six social networks: Instagram, YouTube, TikTok, X, LinkedIn and Reddit.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080D18"/>
+      <stop offset="0.5" stop-color="#0C1424"/>
+      <stop offset="1" stop-color="#101B33"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5B8DEF"/>
+      <stop offset="0.5" stop-color="#8B7CF6"/>
+      <stop offset="1" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="word" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#BBD0FF"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#5B8DEF" stop-opacity="0.30"/>
+      <stop offset="0.6" stop-color="#8B7CF6" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#8B7CF6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0 L0 0 0 40" fill="none" stroke="#18233A" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="520" fill="url(#bg)"/>
+  <rect width="1280" height="520" fill="url(#grid)" opacity="0.55"/>
+  <ellipse cx="640" cy="130" rx="620" ry="330" fill="url(#glow)"/>
+  <rect x="0" y="0" width="1280" height="3" fill="url(#accent)"/>
+
+  <!-- Stormy mark -->
+  <g transform="translate(604,52)">
+    <rect x="0" y="0" width="72" height="72" rx="21" fill="#131F3A" stroke="#31456E" stroke-width="1.5"/>
+    <path d="M40 14 L22 40 H34 L31 58 L50 31 H38 Z" fill="url(#accent)"/>
+  </g>
+
+  <!-- Wordmark -->
+  <text x="640" y="188" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="60" font-weight="700" letter-spacing="-1.8" fill="url(#word)">Stormy AI</text>
+  <text x="640" y="220" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="6.5" fill="#6C7FA3">SOCIAL DATA COOKBOOK</text>
+
+  <line x1="480" y1="248" x2="800" y2="248" stroke="#22314F" stroke-width="1"/>
+
+  <!-- Headline -->
+  <text x="640" y="294" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="31" font-weight="600" letter-spacing="-0.6" fill="#EEF3FF">One API and one MCP server for six social networks</text>
+  <text x="640" y="328" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" fill="#8E9DBB">Search creators · resolve profiles · read posts · find verified emails</text>
+
+  <!-- Platform tiles -->
+  <g>
+    <!-- Instagram -->
+    <g transform="translate(352,368)">
+      <rect x="0" y="0" width="76" height="76" rx="22" fill="#1A1220" stroke="#E4405F" stroke-opacity="0.55" stroke-width="1.5"/>
+      <g transform="translate(21,20) scale(1.4167)" fill="#E4405F">
+        <path d="M12 2.2c3.2 0 3.6 0 4.8.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.81s0 3.54-.07 4.81c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.81.07s-3.54 0-4.81-.07c-1.17-.05-1.8-.25-2.23-.41a3.7 3.7 0 0 1-1.38-.9 3.7 3.7 0 0 1-.9-1.38c-.16-.42-.36-1.06-.41-2.23C2.2 15.6 2.2 15.2 2.2 12s0-3.54.07-4.81c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41C8.46 2.2 8.84 2.2 12 2.2Zm0 1.76c-3.11 0-3.48 0-4.71.07-1.08.05-1.67.23-2.06.38-.52.2-.89.44-1.28.83-.39.39-.63.76-.83 1.28-.15.39-.33.98-.38 2.06-.07 1.23-.07 1.6-.07 4.71s0 3.48.07 4.71c.05 1.08.23 1.67.38 2.06.2.52.44.89.83 1.28.39.39.76.63 1.28.83.39.15.98.33 2.06.38 1.23.07 1.6.07 4.71.07s3.48 0 4.71-.07c1.08-.05 1.67-.23 2.06-.38.52-.2.89-.44 1.28-.83.39-.39.63-.76.83-1.28.15-.39.33-.98.38-2.06.07-1.23.07-1.6.07-4.71s0-3.48-.07-4.71c-.05-1.08-.23-1.67-.38-2.06-.2-.52-.44-.89-.83-1.28a3.44 3.44 0 0 0-1.28-.83c-.39-.15-.98-.33-2.06-.38-1.23-.07-1.6-.07-4.71-.07Zm0 3.02a5.02 5.02 0 1 1 0 10.04 5.02 5.02 0 0 1 0-10.04Zm0 1.76a3.26 3.26 0 1 0 0 6.52 3.26 3.26 0 0 0 0-6.52Zm5.23-3.13a1.17 1.17 0 1 1 0 2.34 1.17 1.17 0 0 1 0-2.34Z"/>
+      </g>
+      <text x="38" y="98" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#8E9DBB">Instagram</text>
+    </g>
+
+    <!-- YouTube -->
+    <g transform="translate(452,368)">
+      <rect x="0" y="0" width="76" height="76" rx="22" fill="#1C1216" stroke="#FF3B30" stroke-opacity="0.55" stroke-width="1.5"/>
+      <g transform="translate(21,20) scale(1.4167)" fill="#FF3B30">
+        <path d="M23.5 6.19a3.02 3.02 0 0 0-2.12-2.14C19.5 3.55 12 3.55 12 3.55s-7.5 0-9.38.5A3.02 3.02 0 0 0 .5 6.19C0 8.07 0 12 0 12s0 3.93.5 5.81a3.02 3.02 0 0 0 2.12 2.14c1.88.5 9.38.5 9.38.5s7.5 0 9.38-.5a3.02 3.02 0 0 0 2.12-2.14C24 15.93 24 12 24 12s0-3.93-.5-5.81ZM9.55 15.57V8.43L15.82 12l-6.27 3.57Z"/>
+      </g>
+      <text x="38" y="98" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#8E9DBB">YouTube</text>
+    </g>
+
+    <!-- TikTok -->
+    <g transform="translate(552,368)">
+      <rect x="0" y="0" width="76" height="76" rx="22" fill="#0F1D22" stroke="#22D3EE" stroke-opacity="0.55" stroke-width="1.5"/>
+      <g transform="translate(21,20) scale(1.4167)" fill="#22D3EE">
+        <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.9 2.9 0 1 1-2.08-2.78V9.39a6.33 6.33 0 1 0 4.44 6.04V9.01a8.16 8.16 0 0 0 4.86 1.57V7.13c-.6 0-1.28-.15-2-.44Z"/>
+      </g>
+      <text x="38" y="98" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#8E9DBB">TikTok</text>
+    </g>
+
+    <!-- X -->
+    <g transform="translate(652,368)">
+      <rect x="0" y="0" width="76" height="76" rx="22" fill="#151A24" stroke="#94A3B8" stroke-opacity="0.55" stroke-width="1.5"/>
+      <g transform="translate(21,20) scale(1.4167)" fill="#E8EDF7">
+        <path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.66l-5.21-6.82-5.97 6.82H1.67l7.73-8.84L1.25 2.25h6.83l4.71 6.23 5.45-6.23Zm-1.16 17.52h1.83L7.08 4.13H5.12l11.96 15.64Z"/>
+      </g>
+      <text x="38" y="98" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#8E9DBB">X</text>
+    </g>
+
+    <!-- LinkedIn -->
+    <g transform="translate(752,368)">
+      <rect x="0" y="0" width="76" height="76" rx="22" fill="#0E1826" stroke="#3B82F6" stroke-opacity="0.6" stroke-width="1.5"/>
+      <g transform="translate(21,20) scale(1.4167)" fill="#3B82F6">
+        <path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05a3.74 3.74 0 0 1 3.37-1.85c3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.23 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.23 0Z"/>
+      </g>
+      <text x="38" y="98" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#8E9DBB">LinkedIn</text>
+    </g>
+
+    <!-- Reddit -->
+    <g transform="translate(852,368)">
+      <rect x="0" y="0" width="76" height="76" rx="22" fill="#1F1410" stroke="#FF6A33" stroke-opacity="0.55" stroke-width="1.5"/>
+      <g transform="translate(21,20) scale(1.4167)" fill="#FF6A33">
+        <path d="M24 12a2.4 2.4 0 0 0-4.06-1.73 11.82 11.82 0 0 0-6.4-2.03l1.09-5.12 3.56.76a1.71 1.71 0 1 0 .17-.84l-3.97-.84a.43.43 0 0 0-.51.33l-1.21 5.71a11.85 11.85 0 0 0-6.51 2.03A2.4 2.4 0 1 0 3.5 14.1c-.04.26-.06.52-.06.79 0 4.01 4.03 7.26 9 7.26s9-3.25 9-7.26c0-.26-.02-.52-.05-.77A2.4 2.4 0 0 0 24 12ZM6 13.71a1.71 1.71 0 1 1 3.43 0 1.71 1.71 0 0 1-3.43 0Zm9.58 4.79c-.85.85-2.2 1.26-3.58 1.26-1.38 0-2.73-.41-3.58-1.26a.43.43 0 0 1 .6-.6c.66.66 1.8 1 2.98 1 1.17 0 2.31-.33 2.97-1a.43.43 0 1 1 .61.6Zm-.29-3.08a1.71 1.71 0 1 1 0-3.43 1.71 1.71 0 0 1 0 3.43Z"/>
+      </g>
+      <text x="38" y="98" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#8E9DBB">Reddit</text>
+    </g>
+  </g>
+
+  <!-- Footer endpoints -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14">
+    <text x="394" y="500" fill="#8B7CF6">MCP</text>
+    <text x="430" y="500" fill="#7E8DAB">https://stormy.ai/mcp</text>
+    <text x="618" y="500" fill="#33425F">·</text>
+    <text x="640" y="500" fill="#5B8DEF">REST</text>
+    <text x="688" y="500" fill="#7E8DAB">https://stormy.ai/api/v1</text>
+  </g>
+</svg>

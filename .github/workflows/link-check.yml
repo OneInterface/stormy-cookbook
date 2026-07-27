@@ -1,0 +1,52 @@
+name: Link check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    # Weekly, so rot in external links surfaces without waiting for a PR.
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  markdown-link-check:
+    name: markdown links
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check every link in every markdown file
+        id: lychee
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: >-
+            --no-progress
+            --include-fragments
+            --max-concurrency 8
+            --accept 200,206,429
+            --config lychee.toml
+            './**/*.md'
+          fail: true
+
+  no-secrets:
+    name: no committed keys
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fail if anything key-shaped is committed
+        run: |
+          # Real Stormy keys are stm_live_ + 43 url-safe base64 chars.
+          # Placeholders (stm_live_...) are short and must keep passing.
+          if grep -rInE 'stm_live_[A-Za-z0-9_-]{16,}' \
+               --include='*.md' --include='*.yml' --include='*.yaml' \
+               --include='*.py' --include='*.ts' --include='*.json' .; then
+            echo "::error::A value matching a live Stormy API key was found. Remove it and rotate the key."
+            exit 1
+          fi
+          echo "No key-shaped values found."

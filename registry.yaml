@@ -1,0 +1,115 @@
+# Machine-readable index of every recipe in this cookbook.
+#
+# Mirrors the convention used by the OpenAI and Claude cookbooks: one entry per
+# runnable document, with the tags a reader (or an agent) would search for.
+# Keep this in sync with recipes/README.md when you add a recipe.
+
+- title: Find influencers by niche
+  path: recipes/01-find-influencers-by-niche.md
+  slug: find-influencers-by-niche
+  description: Turn a plain-English niche into a ranked creator shortlist with follower counts, on TikTok, YouTube or Instagram.
+  date: 2026-07-26
+  authors: [stormy]
+  platforms: [tiktok, youtube, instagram]
+  endpoints: [POST /search]
+  difficulty: beginner
+  tags: [tiktok-api, youtube-api, instagram-api, creator-search, influencer-discovery, search]
+
+- title: Build an outreach list with verified emails
+  path: recipes/02-build-an-outreach-list-with-verified-emails.md
+  slug: outreach-list-verified-emails
+  description: Search, filter on follower band, then enrich verified contact emails in batches of 25 — paying only for the ones that are found.
+  date: 2026-07-26
+  authors: [stormy]
+  platforms: [tiktok, youtube, instagram]
+  endpoints: [POST /search, POST /emails]
+  difficulty: beginner
+  tags: [influencer-email-finder, lead-generation, email-enrichment, outreach, tiktok-api, youtube-api]
+
+- title: Enrich a CRM from handles
+  path: recipes/03-enrich-a-crm-from-handles.md
+  slug: enrich-crm-from-handles
+  description: Resolve a column of profile URLs and handles into normalized profile rows across all six networks.
+  date: 2026-07-26
+  authors: [stormy]
+  platforms: [instagram, youtube, tiktok, x, linkedin, reddit]
+  endpoints: [POST /profile]
+  difficulty: beginner
+  tags: [crm-enrichment, profile-lookup, linkedin-api, data-enrichment, social-media-api]
+
+- title: Competitor content analysis
+  path: recipes/04-competitor-content-analysis.md
+  slug: competitor-content-analysis
+  description: Pull a competitor's posts with include_posts and rank them by engagement to find what actually worked.
+  date: 2026-07-26
+  authors: [stormy]
+  platforms: [tiktok, youtube, instagram]
+  endpoints: [POST /profile]
+  difficulty: intermediate
+  tags: [content-analysis, competitor-research, engagement-rate, youtube-transcripts, tiktok-api]
+
+- title: Monitor a creator over time
+  path: recipes/05-monitor-a-creator-over-time.md
+  slug: monitor-creator-over-time
+  description: Schedule daily fresh profile snapshots as durable jobs and build a growth time series.
+  date: 2026-07-26
+  authors: [stormy]
+  platforms: [instagram, youtube, tiktok, x, linkedin, reddit]
+  endpoints: ["POST /jobs", "GET /jobs/{job_id}"]
+  difficulty: intermediate
+  tags: [monitoring, time-series, durable-jobs, scheduling, growth-tracking]
+
+- title: Cross-platform audience research
+  path: recipes/06-cross-platform-audience-research.md
+  slug: cross-platform-audience-research
+  description: Fan one topic out across all six networks concurrently and merge six field vocabularies into one row shape.
+  date: 2026-07-26
+  authors: [stormy]
+  platforms: [instagram, youtube, tiktok, x, linkedin, reddit]
+  endpoints: [POST /search]
+  difficulty: intermediate
+  tags: [audience-research, cross-platform, market-research, social-media-api, identity-resolution]
+
+- title: Reddit topic listening
+  path: recipes/07-reddit-topic-listening.md
+  slug: reddit-topic-listening
+  description: Rank Reddit threads by comment heat, find the subreddits that own a topic, and mine the language buyers actually use.
+  date: 2026-07-26
+  authors: [stormy]
+  platforms: [reddit, x]
+  endpoints: [POST /search]
+  difficulty: beginner
+  tags: [reddit-api, social-listening, x-api, twitter-api, voice-of-customer, sentiment]
+
+- title: Durable jobs for large collections
+  path: recipes/08-durable-jobs-for-large-collections.md
+  slug: durable-jobs-large-collections
+  description: Queue, poll, dedupe, recover and cancel long-running collections without holding an HTTP connection.
+  date: 2026-07-26
+  authors: [stormy]
+  platforms: [instagram, youtube, tiktok, x, linkedin, reddit]
+  endpoints: ["POST /jobs", "GET /jobs", "GET /jobs/{job_id}", "DELETE /jobs/{job_id}"]
+  difficulty: advanced
+  tags: [durable-jobs, queue, idempotency, retries, rate-limits, bulk-collection]
+
+- title: Use Stormy from an MCP agent
+  path: recipes/09-agent-workflows-with-mcp.md
+  slug: agent-workflows-with-mcp
+  description: Wire the Stormy MCP server into Claude Code, Cursor, Codex or ChatGPT, and the prompts and tool policy that make it behave.
+  date: 2026-07-26
+  authors: [stormy]
+  platforms: [instagram, youtube, tiktok, x, linkedin, reddit]
+  endpoints: [MCP]
+  difficulty: beginner
+  tags: [mcp, mcp-server, model-context-protocol, claude-code, cursor, codex, ai-agents]
+
+- title: Handle errors, rate limits and billing
+  path: recipes/10-errors-rate-limits-and-billing.md
+  slug: errors-rate-limits-billing
+  description: The full error table, a retry policy that honours Retry-After, and a headless recovery loop for an empty balance.
+  date: 2026-07-26
+  authors: [stormy]
+  platforms: []
+  endpoints: [GET /pricing, GET /account, POST /account/top-up]
+  difficulty: intermediate
+  tags: [error-handling, rate-limits, retries, idempotency, billing, usage-metering]
