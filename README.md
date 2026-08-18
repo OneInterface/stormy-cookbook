@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/oneinterface-stormy-cookbook-badge.png)](https://mseep.ai/app/oneinterface-stormy-cookbook)
+
 <p align="center">
   <img src="assets/hero.svg" alt="Stormy AI Social Data Cookbook — one REST API and one MCP server for Instagram, YouTube, TikTok, X, LinkedIn and Reddit" width="100%">
 </p>
